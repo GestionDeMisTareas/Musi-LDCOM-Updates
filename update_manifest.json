@@ -1,6 +1,6 @@
-﻿{
-    "version":  "24.11.6",
-    "package":  "update.zip",
-    "published":  "2026-11-10T15:32:25",
-    "mode":  "client"
+{
+  "version": "24.12.10",
+  "package": "update.zip",
+  "published": "2026-12-07T12:46:02-06:00",
+  "mode": "client"
 }
